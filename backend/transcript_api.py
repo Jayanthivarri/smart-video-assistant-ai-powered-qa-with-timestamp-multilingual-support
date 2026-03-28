@@ -1,6 +1,6 @@
 from youtube_transcript_api import YouTubeTranscriptApi
 
-def get_transcript(video_id):
+def YouTubeTranscriptApi.get_transcript(video_id):
     try:
         transcript_list = YouTubeTranscriptApi().list(video_id)
 

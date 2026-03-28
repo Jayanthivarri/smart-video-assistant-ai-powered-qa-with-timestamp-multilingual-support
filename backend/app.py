@@ -1,6 +1,6 @@
 from fastapi import FastAPI
 from pydantic import BaseModel
-from transcript_api import get_transcript
+from youtube_transcript_api import YouTubeTranscriptApi
 from translator import translate_to_english
 from fastapi import HTTPException
 from auth import create_access_token
